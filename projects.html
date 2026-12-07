@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Nnamdi Ujah</title>
+  <meta name="description" content="Nnamdi Ujah is a full stack engineer in Canada with 7+ years of experience, building products end to end with React, Node.js, NestJS, Prisma, Docker and AWS.">
+  <meta property="og:title" content="Nnamdi Ujah — Full Stack Engineer">
+  <meta property="og:description" content="I build products end to end, from the database to the pixel.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles/index.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Nnamdi Ujah, home">N.U<span>_</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html#work">Work</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="assets/Craig_Ujah_Resume.pdf" class="btn btn--ghost" download>Download CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <p class="eyebrow">PROJECTS · 2019 — 2026</p>
+      <h1 id="page-title">Platforms, products and sites I've shipped.</h1>
+      <p>Recent full-stack builds at Reenato first, then fintech products, apps and client websites from earlier roles.</p>
+    </section>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" class="filter" data-filter="all" aria-pressed="true">All <span class="count">17</span></button>
+      <button type="button" class="filter" data-filter="full" aria-pressed="false">Full stack <span class="count">4</span></button>
+      <button type="button" class="filter" data-filter="product" aria-pressed="false">Products &amp; apps <span class="count">5</span></button>
+      <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile <span class="count">1</span></button>
+      <button type="button" class="filter" data-filter="sites" aria-pressed="false">Websites <span class="count">7</span></button>
+    </div>
+
+    <section class="section" style="padding-top:48px" data-group aria-label="Full-stack projects">
+      <p class="comment">// FULL STACK · REENATO · 2026</p>
+      <div class="featured-list">
+        <article class="feature reveal" data-category="full">
+          <div class="shot"><img class="image-contain" src="assets/images/koratori.png" alt="Koratori ticketing checkout"> </div>
+          <div class="feature__body">
+            <div class="card-title-row"><h2>Koratori Ticketing</h2><span class="kind">Ticketing</span></div>
+            <p>A ticketing platform from inventory to the door: organisers set up events and ticket types, buyers check out and pay, and tickets are issued and validated on entry.</p>
+            <ul class="layers">
+              <li><span>DATA</span>Events, inventory and orders schema</li>
+              <li><span>API</span>Node.js checkout and payment integration</li>
+              <li><span>UI</span>Buyer flow and organiser dashboard</li>
+              <li><span>INFRA</span>Dockerised deploys via GitHub Actions</li>
+            </ul>
+            <ul class="tags"><li class="tag">Node.js</li><li class="tag">REST API</li><li class="tag">Payments</li></ul>
+            <!-- <a href="#" class="feature__link" target="_blank" rel="noopener">View live site →</a>TODO: live URL -->
+          </div>
+        </article>
+        <article class="feature reveal" data-category="full">
+          <div class="shot"><img class="image-cover" src="assets/images/lojay-live.png" alt="Lojay-Live live events platform"> </div>
+          <div class="feature__body">
+            <div class="card-title-row"><h2>Lojay-Live</h2><span class="kind">Live events</span></div>
+            <p>A live-event web platform built to stay up when traffic spikes around launches and shows.</p>
+            <ul class="layers">
+              <li><span>API</span>Content and event APIs</li>
+              <li><span>UI</span>Fast, responsive React frontend</li>
+              <li><span>REAL-TIME</span>Live content updates</li>
+              <li><span>INFRA</span>Caching and CDN on CloudFront/S3</li>
+            </ul>
+            <ul class="tags"><li class="tag">React</li><li class="tag">WebSockets</li><li class="tag">AWS</li><li class="tag">CloudFront</li></ul>
+            <a href="https://www.lojaylive.com" class="feature__link" target="_blank" rel="noopener">View live site →</a><!-- TODO: live URL -->
+          </div>
+        </article>
+        <article class="feature reveal" data-category="full">
+          <div class="shot"><img class="image-cover" src="assets/images/crimson-strande.png" alt="Crimson Strande rebuild"> </div>
+          <div class="feature__body">
+            <div class="card-title-row"><h2>Crimson Strande</h2><span class="kind">API + UI rebuild</span></div>
+            <p>Led a full rebuild of the API in NestJS with Prisma and of the React frontend, replacing legacy code with a typed, modular architecture that is easier to test and extend.</p>
+            <ul class="layers">
+              <li><span>API</span>NestJS REST API with Prisma</li>
+              <li><span>UI</span>Rebuilt React.js frontend</li>
+              <li><span>QUALITY</span>Automated unit and integration tests</li>
+              <li><span>INFRA</span>CI/CD pipeline</li>
+            </ul>
+            <ul class="tags"><li class="tag">NestJS</li><li class="tag">Prisma</li><li class="tag">React</li><li class="tag">TypeScript</li></ul>
+            <a href="https://www.crimsonstrande.com" class="feature__link" target="_blank" rel="noopener">View live site →</a>
+          </div>
+        </article>
+        <article class="feature reveal" data-category="full">
+          <div class="shot"><img class="image-cover" src="assets/images/provincial-lounge.png" alt="Provincial Lounge hospitality platform"> </div>
+          <div class="feature__body">
+            <div class="card-title-row"><h2>Provincial Lounge</h2><span class="kind">Hospitality</span></div>
+            <p>Delivered end to end: a responsive customer-facing site backed by my own data model and APIs, plus admin tooling staff use day to day.</p>
+            <ul class="layers">
+              <li><span>DATA</span>Data model and migrations</li>
+              <li><span>API</span>Backend APIs and auth</li>
+              <li><span>UI</span>React site and admin tools</li>
+              <li><span>INFRA</span>Docker and AWS deployment</li>
+            </ul>
+            <ul class="tags"><li class="tag">React</li><li class="tag">REST API</li><li class="tag">JWT</li><li class="tag">Docker</li></ul>
+            <a href="https://www.theprovinciallounge.ca" class="feature__link" target="_blank" rel="noopener">View live site →</a><!-- TODO: live URL -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:72px" data-group aria-label="Products, apps and client sites">
+      <p class="comment">// PRODUCTS, APPS &amp; CLIENT SITES · 2019 — 2025</p>
+      <div class="project-grid">
+        <a class="project reveal" data-category="product" href="https://lync.eyowo.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/eyowo-image.png" alt="Eyowo admin dashboard" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Eyowo Admin</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">React</span><span class="project__cat">Fintech product</span></div>
+        </a>
+        <a class="project reveal" data-category="product" href="https://www.binance.com/en/blog/all/introducing-bundle-an-africafocused-social-payments-app-for-cash-and-crypto-421499824684900534" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/bundle-image.jpeg" alt="Bundle Africa website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Bundle Africa</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Next.js</span><span class="project__cat">Fintech product</span></div>
+        </a>
+        <a class="project reveal" data-category="product" href="https://clearerpay.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/clearerpay-image.png" alt="ClearerPay website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>ClearerPay</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Next.js</span><span class="project__cat">Fintech product</span></div>
+        </a>
+        <a class="project reveal" data-category="product" href="https://app.trybeone.ng" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/trybe-one-app.png" alt="Trybe One web app" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Trybe One App</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">React</span><span class="project__cat">Web app</span></div>
+        </a>
+        <a class="project reveal" data-category="product" href="https://mookie.app" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/mookieapp-image.png" alt="Mookie web app" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Mookie App</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">React</span><span class="project__cat">Web app</span></div>
+        </a>
+        <a class="project reveal" data-category="mobile" href="https://apps.apple.com/ng/app/snapcart-your-shop-assistant/id6467751729" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/snapcart-image.jpg" alt="Snapcart mobile app" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Snapcart</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">React Native</span><span class="project__cat">Mobile app · iOS</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://www.welkom-u.ca" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/welkomu-image.png" alt="Welkom U website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Welkom U</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Website</span><span class="project__cat">Company website</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://mymookie.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/mookie-image.png" alt="Mookie marketing website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Mookie Website</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Website</span><span class="project__cat">Marketing site</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://www.atlanticgrowthsolutions.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/ags-image.png" alt="Atlantic Growth Solutions website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Atlantic Growth Solutions</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">WordPress</span><span class="project__cat">Client website</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://musingsinthecity.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/Musings-Image.jpeg" alt="Musings in the City website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Musings in the City</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">WordPress</span><span class="project__cat">Client website</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://3bhotpot.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/3b-hotpot-image.png" alt="3B&#x27;s Hotpot website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>3B&#x27;s Hotpot</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Website</span><span class="project__cat">Client website</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://www.meindtherapy.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/meind-image.png" alt="Meind Therapy website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Meind Therapy</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Website</span><span class="project__cat">Client website</span></div>
+        </a>
+        <a class="project reveal" data-category="sites" href="https://www.jazzrealtiesltd.com" target="_blank" rel="noopener">
+          <div class="shot"><img class="image-cover" src="assets/jazz-image.png" alt="Jazz Realties website" loading="lazy" width="680" height="300"></div>
+          <div class="card-title-row"><h3>Jazz Realties</h3><span class="project__arrow" aria-hidden="true">↗</span></div>
+          <div class="project__meta"><span class="tag">Website</span><span class="project__cat">Client website</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="cta reveal">
+      <h2>Want something like this built?</h2>
+      <a href="index.html#contact" class="btn btn--primary">Get in touch</a>
+    </section>
+
+    <footer class="site-footer">
+      <span>© <span id="year">2026</span> Nnamdi Ujah</span>
+      <span>Hand-built with HTML, CSS &amp; JS · Hosted on Netlify</span>
+    </footer>
+  </main>
+</body>
+</html>
